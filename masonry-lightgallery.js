@@ -40,7 +40,8 @@ export function initMasonryLightGallery(imageGridContainer, sections) {
         itemSelector: '.grid-item',
         columnWidth: 380,
         gutter: 12,
-        fitWidth: true
+        fitWidth: true,
+        horizontalOrder: true,
 
     });
 

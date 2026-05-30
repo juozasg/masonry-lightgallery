@@ -39,6 +39,10 @@
   color: #aaa !important;
 }
 
+.lg-toolbar {
+  width: 100vw;
+}
+
 .lg-toolbar button {
   color: black !important;
 }
