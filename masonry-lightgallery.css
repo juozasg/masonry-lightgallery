@@ -13,7 +13,7 @@
 }
 
 .grid-item img {
-  width: 380px;
+  width: 360px;
 }
 
 @media (max-width: 430px) {
@@ -30,8 +30,12 @@
   background: white;
 }
 
+.lg-backdrop {
+  background-color: white;
+}
+
 .lg-outer button {
-  background: white;
+  background: transparent;
   color: black;
 }
 
@@ -53,11 +57,12 @@
 
 .lg-toolbar .lg-counter {
   color: black !important;
-	font-size: 18px;
-	font-weight: 600;
+  font-size: 18px;
+  font-weight: 600;
 }
 
-.lg-toolbar .lg-download, .lg-toolbar .lg-download:hover {
+.lg-toolbar .lg-download,
+.lg-toolbar .lg-download:hover {
   color: black !important;
 }
 

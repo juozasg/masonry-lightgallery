@@ -27,7 +27,7 @@ export function initMasonryLightGallery(imageGridContainer, sections) {
         const img = document.createElement('img');
         img.src = section.imageThumbnailUrl;
         // img.alt = section.title;
-        const caption = `<div id='caption-${section.id}'>${section.title}<br/><b>${section.description}</b></div>`;
+        const caption = `<div class='caption' id='caption-${section.id}'>${section.title}<br/><b>${section.description}</b></div>`;
         link.setAttribute('data-sub-html', caption);
         link.appendChild(img);
         gridItem.appendChild(link);
@@ -38,7 +38,7 @@ export function initMasonryLightGallery(imageGridContainer, sections) {
     const msnry = new Masonry(imageGridContainer, {
         // options
         itemSelector: '.grid-item',
-        columnWidth: 380,
+        columnWidth: 360,
         gutter: 12,
         fitWidth: true,
         horizontalOrder: true,
