@@ -1,0 +1,20 @@
+{
+  "name": "masonry-lightgallery",
+  "version": "1.0.0",
+  "description": "lightgallery with masonry layout for thumbs",
+  "homepage": "https://github.com/juozasg/masonry-lightgallery#readme",
+  "bugs": {
+    "url": "https://github.com/juozasg/masonry-lightgallery/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/juozasg/masonry-lightgallery.git"
+  },
+  "license": "GPL",
+  "author": "Juozas Gaigalas",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
